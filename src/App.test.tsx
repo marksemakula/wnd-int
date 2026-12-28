@@ -14,10 +14,10 @@ describe('footer', () => {
     expect(renderPage('/')).toMatch(/©[^A-Z]*2027/)
   })
 
-  test('credits Inzozi and lists every contact', () => {
+  test('credits Inzozi and lists the footer contacts', () => {
     const [, footer] = renderPage('/').split('<footer')
     expect(footer).toContain('href="https://www.inzozi.co"')
-    expect(footer.match(/mailto:/g)).toHaveLength(3)
+    expect(footer.match(/mailto:[^"]+/g)).toEqual(['mailto:david@wndinternational.com', 'mailto:wayne@wndinternational.com'])
     expect(footer).toContain('App Store')
     expect(footer).toContain('Google Play')
   })

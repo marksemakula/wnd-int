@@ -4,6 +4,12 @@ export const CONTACTS = [
   { name: 'Wayne Morgan', role: 'Business Development Director', email: 'wayne@wndinternational.com' },
 ] as const
 
+/** The shorter list shown in the footer of every page. */
+export const FOOTER_CONTACTS = [
+  { role: 'Director East Africa', email: 'david@wndinternational.com' },
+  { role: 'Business Development Director', email: 'wayne@wndinternational.com' },
+] as const
+
 export const DISPATCH_LOCATION = {
   place: 'Rayong, Thailand',
   detail: 'Eastern Economic Corridor',

@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 import inzoziLogo from '../assets/inzozi-logo-white.png'
 import appleIcon from '../assets/store-apple.svg'
 import googlePlayIcon from '../assets/store-googleplay.svg'
-import { CONTACTS, DISPATCH_LOCATION } from '../content/contact'
+import { DISPATCH_LOCATION, FOOTER_CONTACTS } from '../content/contact'
 import { APP_STORES, COMPANY_NAME, CONTACT_PATH, DEVELOPER, NAV_ITEMS } from '../content/site'
 import { FooterIcon } from './FooterIcon'
 import { Logo } from './Logo'
@@ -35,7 +35,7 @@ export function Footer() {
 
         <div>
           <h2 className="footer-heading">Contact information</h2>
-          {CONTACTS.map(({ role, email }) => (
+          {FOOTER_CONTACTS.map(({ role, email }) => (
             <div key={email} className="footer-contact">
               <FooterIcon name="mail" />
               <div className="footer-detail">
