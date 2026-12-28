@@ -1,0 +1,19 @@
+/* Ubuntu is stored with the site, so no font package or outside service is needed. */
+@font-face {
+  font-family: Ubuntu;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/ubuntu-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: Ubuntu;
+  font-weight: 500;
+  font-display: swap;
+  src: url('./fonts/ubuntu-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: Ubuntu;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/ubuntu-latin-700-normal.woff2') format('woff2');
+}
