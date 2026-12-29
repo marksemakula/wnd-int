@@ -1,7 +1,7 @@
 /* Header and hover changes, and one slow drift behind the key figures. Nothing else moves while the page loads. */
-@keyframes figures-drift { to { transform: translate(112px, 112px); } }
+@keyframes figures-drift { to { transform: translate(66.15px, 230.7px); } }
 @media (prefers-reduced-motion: no-preference) {
   .header-bar, .site-header-row, .brand-logo, .nav-link { transition: background-color 220ms, border-color 220ms, color 220ms, padding 220ms, width 220ms; }
   .button, .nav-action, .card-link { transition: background-color 150ms, color 150ms; }
-  .figures-drift { animation: figures-drift 16s linear infinite; }
+  .figures-drift { animation: figures-drift 32s linear infinite; }
 }

@@ -78,9 +78,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .table-scroll:focu
 .page-title { margin: 0; max-width: 13em; font-family: var(--font); font-weight: 700; font-size: clamp(36px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
 .page-intro { margin: 24px 0 0; max-width: 30em; font-size: 18px; color: var(--sky); }
 
-/* A quiet greyscale band. The pattern layer is one tile (112px) larger than the band, so it can drift without showing an edge. */
+/* A quiet greyscale band. The pattern layer starts one tile above and to the left of the band, so it can drift along its columns without showing an edge. */
 .figures { position: relative; overflow: hidden; background: #F6F6F6; }
-.figures-drift { position: absolute; left: -112px; top: -112px; width: calc(100% + 112px); height: calc(100% + 112px); }
+.figures-drift { position: absolute; left: -67px; top: -231px; width: calc(100% + 67px); height: calc(100% + 231px); }
 .figures-grid { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 0; margin-bottom: 0; padding-top: 60px; padding-bottom: 60px; }
 .figure { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding-left: 28px; border-left: 1px solid #C4C4C4; }
 .figure:first-child { padding-left: 0; border-left: 0; }
@@ -103,7 +103,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .table-scroll:focu
 .patterned > .wrap { position: relative; }
 .pattern { display: block; position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
 .pattern-light { opacity: 0.09; }
-.pattern-grey { opacity: 0.09; }
+.pattern-grey { opacity: 0.08; }
 .pattern-blue { opacity: 0.2; }
 
 .split { display: flex; flex-wrap: wrap; gap: 48px 80px; }
