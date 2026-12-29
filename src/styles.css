@@ -78,9 +78,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .table-scroll:focu
 .page-title { margin: 0; max-width: 13em; font-family: var(--font); font-weight: 700; font-size: clamp(36px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
 .page-intro { margin: 24px 0 0; max-width: 30em; font-size: 18px; color: var(--sky); }
 
-/* A quiet greyscale band. The pattern layer starts one tile above and to the left of the band, so it can drift along its columns without showing an edge. */
-.figures { position: relative; overflow: hidden; background: #F6F6F6; }
-.figures-drift { position: absolute; left: -133px; top: -462px; width: calc(100% + 133px); height: calc(100% + 462px); }
+/* The pattern layer starts one tile (760px) to the left of the band, so it can drift sideways without showing an edge. */
+.figures { position: relative; overflow: hidden; background: #F4FAFF; }
+.figures-drift { position: absolute; left: -760px; top: 0; width: calc(100% + 760px); height: 100%; }
 .figures-grid { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 0; margin-bottom: 0; padding-top: 60px; padding-bottom: 60px; }
 .figure { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding-left: 28px; border-left: 1px solid #8A8A8A; }
 .figure:first-child { padding-left: 0; border-left: 0; }
@@ -104,6 +104,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .table-scroll:focu
 .pattern { display: block; position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
 .pattern-light { opacity: 0.09; }
 .pattern-blue { opacity: 0.2; }
+.pattern-bold-blue { opacity: 0.38; }
 
 .split { display: flex; flex-wrap: wrap; gap: 48px 80px; }
 .split-half { flex: 1 1 420px; min-width: 0; }
@@ -188,7 +189,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .table-scroll:focu
 .cta-body { margin: 12px 0 0; font-size: 18px; }
 
 .site-footer { background: var(--black); color: #FFFFFF; font-size: 16px; }
-.site-footer .pattern { opacity: 0.04; }
+.site-footer .pattern { opacity: 0.1; }
 .footer-columns { display: grid; grid-template-columns: 1.1fr 0.7fr 1.15fr 1.15fr; gap: 48px; padding-top: 72px; padding-bottom: 12px; }
 .site-footer .brand-logo { width: 128px; margin-bottom: 18px; }
 .footer-name { margin: 0 0 12px; font-weight: 700; font-size: 20px; line-height: 1.3; }

@@ -15,7 +15,7 @@ const QUICK_LINKS = [{ label: 'Home', path: '/' }, ...NAV_ITEMS, { label: 'Conta
 export function Footer() {
   return (
     <footer className="site-footer patterned">
-      <Pattern motif="diamond" tone="light" />
+      <Pattern motif="blocks" tone="bold-light" />
       <WeaveStrip />
       <div className="wrap footer-columns">
         <div>

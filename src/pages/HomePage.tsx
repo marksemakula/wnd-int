@@ -5,6 +5,7 @@ import { CallToAction } from '../components/CallToAction'
 import { Pattern } from '../components/Pattern'
 import { Photo } from '../components/Photo'
 import { DiamondStage } from '../components/DiamondStage'
+import { EnergyPattern } from '../components/EnergyPattern'
 import { KEY_FIGURES, PARTNERSHIP_STAGES, PROCESS_STEPS, SERVICES, SUPPLY_RISKS } from '../content/home'
 import { CONTACT_PATH } from '../content/site'
 import { usePageSetup } from '../lib/usePageSetup'
@@ -39,7 +40,7 @@ export function HomePage() {
       </section>
 
       <section aria-label="Key figures" className="figures">
-        <div className="figures-drift"><Pattern motif="carved" tone="grey" /></div>
+        <div className="figures-drift"><EnergyPattern /></div>
         <dl className="wrap figures-grid">
           {KEY_FIGURES.map(({ value, label }) => (
             <div key={value} className="figure">
@@ -66,7 +67,7 @@ export function HomePage() {
       </section>
 
       <section className="dark patterned">
-        <Pattern motif="diamond" tone="light" />
+        <Pattern motif="blocks" tone="bold-blue" />
         <div className="wrap section">
           <h2 className="heading heading-light narrow">You own the client relationship. We supply and engineer the rest.</h2>
           <div className="grid grid-3">
