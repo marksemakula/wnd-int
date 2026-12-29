@@ -82,9 +82,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .table-scroll:focu
 .figures { position: relative; overflow: hidden; background: #F6F6F6; }
 .figures-drift { position: absolute; left: -67px; top: -231px; width: calc(100% + 67px); height: calc(100% + 231px); }
 .figures-grid { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 0; margin-bottom: 0; padding-top: 60px; padding-bottom: 60px; }
-.figure { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding-left: 28px; border-left: 1px solid #C4C4C4; }
+.figure { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding-left: 28px; border-left: 1px solid #8A8A8A; }
 .figure:first-child { padding-left: 0; border-left: 0; }
-.figure-label { font-size: 16px; color: #4D4D4D; }
+.figure-label { font-size: 16px; color: #333333; }
 .figure-value { margin: 0; font-family: var(--font); font-weight: 700; font-size: clamp(30px, 2.7vw, 38px); line-height: 1.3; letter-spacing: -0.025em; color: var(--black); white-space: nowrap; }
 
 .heading { margin: 0; font-family: var(--font); font-weight: 700; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.12; letter-spacing: -0.02em; color: var(--black); text-wrap: balance; }
@@ -103,7 +103,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .table-scroll:focu
 .patterned > .wrap { position: relative; }
 .pattern { display: block; position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
 .pattern-light { opacity: 0.09; }
-.pattern-grey { opacity: 0.08; }
 .pattern-blue { opacity: 0.2; }
 
 .split { display: flex; flex-wrap: wrap; gap: 48px 80px; }
@@ -244,7 +243,7 @@ a.store-badge:hover { background: #333333; }
   .hero-photo { width: 100%; }
   .footer-columns { grid-template-columns: 1fr; padding-bottom: 32px; }
   .figures-grid { grid-template-columns: 1fr; gap: 0; padding-top: 20px; padding-bottom: 20px; }
-  .figure, .figure:nth-child(odd) { padding: 20px 0; border-left: 0; border-bottom: 1px solid #C4C4C4; }
+  .figure, .figure:nth-child(odd) { padding: 20px 0; border-left: 0; border-bottom: 1px solid #8A8A8A; }
   .figure:last-child { border-bottom: 0; }
   .wrap { padding-left: 20px; padding-right: 20px; }
   .section { padding-top: 68px; padding-bottom: 68px; }
