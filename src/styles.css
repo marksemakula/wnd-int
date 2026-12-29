@@ -78,9 +78,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .table-scroll:focu
 .page-title { margin: 0; max-width: 13em; font-family: var(--font); font-weight: 700; font-size: clamp(36px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
 .page-intro { margin: 24px 0 0; max-width: 30em; font-size: 18px; color: var(--sky); }
 
-/* A quiet greyscale band. The pattern layer starts one tile (960px) to the left of the band, so it can drift sideways without showing an edge. */
+/* A quiet greyscale band. The pattern layer starts one tile above and to the left of the band, so it can drift along its columns without showing an edge. */
 .figures { position: relative; overflow: hidden; background: #F6F6F6; }
-.figures-drift { position: absolute; left: -960px; top: 0; width: calc(100% + 960px); height: 100%; }
+.figures-drift { position: absolute; left: -133px; top: -462px; width: calc(100% + 133px); height: calc(100% + 462px); }
 .figures-grid { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 0; margin-bottom: 0; padding-top: 60px; padding-bottom: 60px; }
 .figure { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding-left: 28px; border-left: 1px solid #8A8A8A; }
 .figure:first-child { padding-left: 0; border-left: 0; }
@@ -107,7 +107,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .table-scroll:focu
 
 .split { display: flex; flex-wrap: wrap; gap: 48px 80px; }
 .split-half { flex: 1 1 420px; min-width: 0; }
-.split-form { flex: 2 1 960px; min-width: 0; }
+.split-form { flex: 2 1 520px; min-width: 0; }
 .split-side { flex: 1 1 300px; min-width: 0; }
 .ruled { padding: 24px 0; border-bottom: 1px solid var(--line); }
 .text-link { display: inline-block; padding: 6px 0; font-weight: 500; text-decoration: none; color: var(--blue-text); overflow-wrap: anywhere; }

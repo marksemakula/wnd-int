@@ -39,7 +39,7 @@ export function HomePage() {
       </section>
 
       <section aria-label="Key figures" className="figures">
-        <div className="figures-drift"><Pattern motif="curl" tone="grey" /></div>
+        <div className="figures-drift"><Pattern motif="carved" tone="grey" /></div>
         <dl className="wrap figures-grid">
           {KEY_FIGURES.map(({ value, label }) => (
             <div key={value} className="figure">

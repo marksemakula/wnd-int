@@ -51,6 +51,3 @@ treatment and blue layer already in the file. The engineer's file is 884 px wide
 
 The logo files are `wnd-logo-black.svg` and `wnd-logo-white.svg` in `src/assets`.
 The brand colours are black `#000000`, blue `#0183F3`, pale blue `#D9EDFF` and white.
-
-The round pattern behind the key figures is an original drawing made by
-`scripts/draw-curl-pattern.mjs`. Change `SEED` there for a new arrangement.
