@@ -9,7 +9,7 @@ interface PageHeroProps {
 export function PageHero({ title, children }: PageHeroProps) {
   return (
     <section className="page-hero">
-      <Pattern motif="diamond" tone="light" />
+      <Pattern motif="blocks" tone="bold-blue" />
       <div aria-hidden="true" className="facet page-facet-blue" />
       <div className="wrap page-hero-text">
         <h1 className="page-title">{title}</h1>

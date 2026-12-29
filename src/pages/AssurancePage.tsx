@@ -34,7 +34,7 @@ export function AssurancePage() {
       </section>
 
       <section className="dark patterned">
-        <Pattern motif="diamond" tone="light" />
+        <Pattern motif="blocks" tone="bold-blue" />
         <div className="wrap section">
           <h2 className="heading heading-light">Battery safety and resilience</h2>
           <div className="grid grid-3">

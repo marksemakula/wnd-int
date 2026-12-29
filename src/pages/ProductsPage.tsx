@@ -56,7 +56,7 @@ export function ProductsPage() {
       </section>
 
       <section className="dark patterned">
-        <Pattern motif="diamond" tone="light" />
+        <Pattern motif="blocks" tone="bold-blue" />
         <div className="wrap section">
           <h2 className="heading heading-light narrow">Reference system: 1 MWp of solar with 1 MW / 2.28 MWh of storage</h2>
           <div className="grid grid-3">
